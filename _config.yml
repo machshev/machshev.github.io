@@ -1,3 +1,8 @@
 theme: jekyll-theme-hacker
 title: Machshev
 description: Thinker
+# Jekyll leaves out dot-directories unless they are included. .well-known
+# holds the Android App Links statement that lets the Haqor app open
+# https://machshev.github.io/haqor/ links.
+include:
+  - .well-known

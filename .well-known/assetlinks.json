@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.haqor",
+      "sha256_cert_fingerprints": [
+        "FD:BB:C3:C5:B5:FB:94:1F:71:E2:68:27:B6:9D:9C:B8:3D:98:2C:95:12:16:42:5D:78:D0:87:68:4E:CE:33:C4"
+      ]
+    }
+  }
+]
